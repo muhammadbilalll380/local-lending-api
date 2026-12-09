@@ -1,0 +1,14 @@
+# Local Lending API
+
+A lightweight local lending REST API built with **Python**, **Flask**, and **SQLite** as a controlled local target for security testing tasks.
+
+> **Disclaimer:** All borrower records, identification numbers, bank details, and repayment histories used in this project are **100% randomly generated sample data**. No real personal or financial data is stored or processed.
+
+## Scope & Authorisation
+See [`SCOPE_AND_AUTHORISATION.md`](SCOPE_AND_AUTHORISATION.md) for the dated scope statement restricting all testing strictly to `localhost` (`127.0.0.1`).
+
+## Setup and Run Steps
+
+1. **Install dependencies:**
+   ```bash
+   pip install -r requirements.txt
