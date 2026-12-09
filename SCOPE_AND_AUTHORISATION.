@@ -1,0 +1,14 @@
+# Scope and Authorisation Statement
+
+- **Date:** December 9, 2026
+- **Project:** Local Lending API (Security Testing Target)
+- **Author:** Muhammad Bilal
+
+## Authorisation and Scope
+I hereby state and confirm that I am the creator and sole owner of this local lending API application and its synthetic database. 
+
+1. **Local Testing Only:** All testing, querying, and security assessments performed against this API will be strictly restricted to my local development environment (`http://127.0.0.1:5000` / `localhost`).
+2. **No External Targets:** No external servers, third-party networks, live financial systems, or public endpoints are within the scope of this work.
+3. **Synthetic Data Only:** All borrower records, identification numbers, bank details, and repayment histories in this repository are randomly generated fake sample data.
+
+This statement was written and committed prior to executing any tests against the API.
